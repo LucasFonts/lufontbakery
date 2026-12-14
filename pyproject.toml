@@ -1,6 +1,6 @@
 [project]
 name = "lufontbakery"
-version = "1.2.3"
+version = "1.2.4"
 description = "A font quality assurance tool for everyone"
 readme = { file = "README.md", content-type = "text/markdown" }
 requires-python = ">=3.13"
@@ -25,16 +25,16 @@ maintainers = [
 
 dependencies = [
   "Jinja2 >= 3.1.6",  # issue #4717
-  "PyYAML >= 6.0.3",
+  "PyYAML >= 6.0.4",
   "beziers >= 0.6.0, == 0.6.*",
   "cmarkgfm >= 2025.10.22",
   "defcon >= 0.12.2",
   "dehinter >= 4.0.0",  # 3.1.0 added dehinter.font.hint function
-  "fontTools[ufo] >= 4.67.0, < 4.69.0",  # varLib.interpolatableHelpers.InterpolatableProblem
+  "fontTools[ufo] >= 4.67.0, < 4.70.0",  # varLib.interpolatableHelpers.InterpolatableProblem
   "freetype-py >= 2.3.0, < 2.4.0",  # see: https://github.com/fonttools/fontbakery/issues/4143
   "munkres",
   "opentypespec >= 1.9.2",  # recognize 'sunu' script tag for Sunuwar (fontbakery/issues/5014)
-  "packaging >= 26.3",  # VERSION_PATTERN was added on v14.5 (fontbakery/issues/4792)
+  "packaging >= 26.4",  # VERSION_PATTERN was added on v14.5 (fontbakery/issues/4792)
   "pip-api",
   "pyots >= 9.3.0, == 9.*",
   "requests >= 2.34.2",
