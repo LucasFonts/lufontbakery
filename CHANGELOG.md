@@ -1,5 +1,10 @@
 Below are the noteworthy changes from each release.
 
+## 1.2.4 (2026-12-14)
+
+- Allow FontTools v4.69.x
+- Fix fontbakery update check
+
 ## 1.2.3 (2026-11-02)
 
 ### Bugfixes
